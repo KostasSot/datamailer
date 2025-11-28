@@ -6,5 +6,5 @@ MAIL_PORT=587
 MAIL_USERNAME=your.email@gmail.com
 MAIL_PASSWORD=your-16-char-app-password
 MAIL_ENCRYPTION=tls
-MAIL_FROM_ADDRESS=your.email@gmail.com
+MAIL_FROM_ADDRESS="your.email@gmail.com"
 MAIL_FROM_NAME="${APP_NAME}"
